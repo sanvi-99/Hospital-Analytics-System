@@ -1,0 +1,34 @@
+DATA QUALITY REPORT - Hospital Admissions
+====================================================
+
+Rows loaded                                                  8,776
+Exact duplicate rows removed                                    43
+Rows after duplicate removal                                 8,733
+Rows with DD/MM/YYYY dates (standardised)                      260
+Unreadable admit dates (rejected)                                0
+Unreadable discharge dates                                       6
+Missing discharge dates                                        172
+Discharge before admission (INVALID_DATES)                      26
+Same-day discharges (SAME_DAY)                                 282
+Overlapping stays (OVERLAP)                                     41
+Open stays - no discharge date (OPEN)                          172
+Valid rows used for KPIs (OK + SAME_DAY)                     8,488
+Days with occupancy above 100% (should be 0)                     0
+Peak-load days (hospital occupancy >= 90%)                      10
+
+KEY KPIs
+----------------------------------------------------
+Total valid admissions                                        8488
+Average LOS (days)                                            4.27
+Median LOS (days)                                              3.0
+Average hospital occupancy (%)                               76.56
+Highest daily occupancy (%)                                   95.0
+Total beds (assumed)                                           120
+
+Status flag counts
+----------------------------------------------------
+OK                                                           8,206
+SAME_DAY                                                       282
+OPEN                                                           172
+OVERLAP                                                         41
+INVALID_DATES                                                   32

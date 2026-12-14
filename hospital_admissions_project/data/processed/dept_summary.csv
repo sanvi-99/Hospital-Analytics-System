@@ -1,0 +1,9 @@
+department,admissions,avg_los_days,median_los_days,same_day_stays,avg_occupancy_pct,peak_occupancy_pct,total_beds
+Oncology,466,7.97,7.0,2,78.39,100.0,12
+Neurology,545,6.55,6.0,6,76.12,100.0,12
+Orthopedics,673,6.08,5.0,9,73.65,100.0,14
+Cardiology,860,4.98,4.0,24,77.09,100.0,14
+General Medicine,1504,4.93,4.0,30,77.83,100.0,24
+Pediatrics,1202,3.5,3.0,34,75.7,100.0,14
+Obstetrics,1378,2.99,2.0,63,75.39,100.0,14
+Emergency,1860,2.6,2.0,114,77.46,100.0,16
