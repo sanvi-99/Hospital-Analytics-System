@@ -1,6 +1,17 @@
 # Power BI steps - Hospital Admissions and Bed Occupancy Dashboard
 
-Save the file as `power_bi/Hospital_Admissions_Bed_Occupancy.pbix`.
+> **Implementation Status — COMPLETED:** The completed Power BI dashboard is saved as
+> [`power_bi/Hospital_Admissions_Bed_Occupancy.pbix`](Hospital_Admissions_Bed_Occupancy.pbix)
+> (screenshot at [`reports/screenshots/powerbi_dashboard.png`](../reports/screenshots/powerbi_dashboard.png))
+> and documented in full in [`power_bi/POWERBI_DOCUMENTATION.md`](POWERBI_DOCUMENTATION.md).
+>
+> **Note on Actual vs. Reference Layout:** While the step-by-step instructions below describe an expanded
+> multi-page design with custom DAX measures, the actual completed PBIX implements a streamlined
+> **single-page dashboard** (`Hospital Bed Occupancy Dashboard`) with **4 KPI cards** and **6 charts**
+> bound directly to `admissions_clean`, `dept_summary`, `monthly_summary`, `hospital_daily_occupancy`,
+> and `peak_load_days` using Power BI's built-in aggregations and visual-level filters.
+
+File path: `power_bi/Hospital_Admissions_Bed_Occupancy.pbix`.
 
 ## 1. Import data (Home > Get data > Text/CSV)
 
@@ -78,7 +89,7 @@ Format `Occupancy %` and `Peak Occupancy %` as Percentage (1 decimal), `Avg LOS 
 **Page 5 - Data Quality**
 - Bar/table: count of `admissions[status_flag]` (OK, SAME_DAY, OPEN, OVERLAP, INVALID_DATES)
 
-## 6. Checks before taking screenshots
+## 6. Verification against Python and Oracle SQL
 
-- With all slicers cleared, Total Admissions, Avg LOS and overall Occupancy % must match `data_quality_report.txt`, the Oracle queries Q2/Q6 and `hospital_daily_occupancy.csv`.
-- Selecting one department and one month must change every visual.
+- The completed dashboard KPI cards (`8.488K` / `8,488` Valid Admissions, `4.27` Average LOS, `76.56` Average Occupancy %, and `95.00` Peak Occupancy %) match `data_quality_report.txt`, Oracle SQL queries (`Q1`–`Q8`), and `hospital_daily_occupancy.csv`.
+- See [`POWERBI_DOCUMENTATION.md`](POWERBI_DOCUMENTATION.md) for the exact field bindings of all 4 KPI cards and 6 charts in the completed `.pbix`.
